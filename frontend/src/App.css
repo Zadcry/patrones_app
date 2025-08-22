@@ -1,0 +1,6 @@
+.App { text-align: center; font-family: sans-serif; }
+form { margin: 20px; }
+input { margin: 5px; padding: 8px; }
+table { margin: auto; border-collapse: collapse; width: 60%; }
+th, td { border: 1px solid #ddd; padding: 8px; }
+th { background-color: #f2f2f2; }
