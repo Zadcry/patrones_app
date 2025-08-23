@@ -14,7 +14,7 @@ function App() {
   // Función para obtener los estudiantes del backend
   const fetchEstudiantes = async () => {
     try {
-      const response = await fetch(API_URL);
+      const response = await fetch('/api/estudiantes');
       if (!response.ok) {
         throw new Error(`HTTP error! status: ${response.status}`);
       }
@@ -38,7 +38,7 @@ function App() {
     const nuevoEstudiante = { nombre, materia, nota: parseFloat(nota) };
     
     try {
-      const response = await fetch(API_URL, {
+      const response = await fetch('/api/estudiantes', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
